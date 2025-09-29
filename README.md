@@ -24,9 +24,10 @@ Here are some of my featured dashboards:
 ## 📈 My GitHub Stats
 ![Anirudh's GitHub stats](https://github-readme-stats.vercel.app/api?username=anirudhms539&show_icons=true&theme=radical)
 
+
 ---
 
 ## 📬 Contact Me
-- 📧 Email: your-email@example.com  
-- 💼 LinkedIn: [Your LinkedIn link]  
+- 📧 Email: anirudhmanjhi539@gmail.com 
+- 💼 LinkedIn: www.linkedin.com/in/anirudh-manjhi 
 - 🎯 Fiverr: [Your Fiverr link]  
